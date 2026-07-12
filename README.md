@@ -1,2 +1,2 @@
-# python-s-collections-modules
-will talk about diff types of modules
+# practicing-python
+different types of python programs
